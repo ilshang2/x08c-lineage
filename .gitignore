@@ -1,0 +1,9 @@
+shop-kiosk/build/
+shop-kiosk/app/build/
+shop-kiosk/.gradle/
+shop-kiosk/local.properties
+voices/
+*.so
+*.jks
+*.img
+*.dex

@@ -1,0 +1,13 @@
+# X08C：/vendor/etc/init/x08c.rc
+on post-fs-data
+    setprop persist.bluetooth.enablenewavrcp false
+
+service x08c_btdisc /system/bin/sh /vendor/etc/x08c/x08c-btdisc.sh
+    user root
+    group root
+    seclabel u:r:su:s0
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start x08c_btdisc
